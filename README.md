@@ -1,6 +1,6 @@
 # Carlos Mestre González
 
-**Observability · SRE · Infrastructure QA** — Remote from La Palma, Canary Islands (UTC+0/+1, one hour behind CET)
+**Senior Observability, DevOps/SRE & Infrastructure QA Engineer · Python · Kubernetes · Terraform · Prometheus/EL** — Remote from La Palma, Canary Islands (UTC+0/+1, one hour behind CET)
 
 I build and test the systems that tell you whether production is healthy: monitoring stacks (Prometheus, Grafana, Alertmanager, ELK), the Kubernetes and Terraform infrastructure underneath them, and the Python test suites that prove both actually work.
 
