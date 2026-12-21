@@ -6,6 +6,12 @@ I build and test the systems that tell you whether production is healthy: monito
 
 Currently Senior QA Engineer in an observability team at a SaaS company — a hybrid QA + DevOps role: validating the observability platform, operating its monitoring stack, and 24/7 on-call. Previously: Python Quality Engineering at Red Hat (storage and virtualization, 4 years), software engineer at Opera Software (Oslo), grid monitoring intern at CERN (ATLAS), and Sun Microsystems.
 
+## Selected work
+
+| Repository | What it shows |
+|---|---|
+| [co2-sensor-exporter](https://github.com/carlosm/co2-sensor-exporter) | Production pure-Python telemetry exporter (Telegraf -> InfluxDB -> Grafana), sensor-side timestamps, `co2_scrape` self-monitoring, hardened `read_only` container, offline tests + Trivy CI |
+
 ## How I work
 
 - **Alerts are code.** Version-controlled, unit-tested, and every page links to a runbook.
